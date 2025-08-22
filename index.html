@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>หญ้าพันธุ์สำหรับวัวชน - บ้านป่าพะยอม</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: 'Sarabun', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #388E3C;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 960px;
+      margin: auto;
+    }
+
+    .product {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .product img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      margin-top: 10px;
+      color: #2E7D32;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ศูนย์จำหน่ายหญ้าพันธุ์สำหรับวัวชน</h1>
+    <p>ชุมชนบ้านป่าพะยอม จังหวัดพัทลุง</p>
+  </header>
+
+  <nav>
+    <a href="#products">สินค้า</a>
+    <a href="#contact">ติดต่อเรา</a>
+  </nav>
+
+  <section id="products">
+    <h2>สินค้าของเรา</h2>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/800x300?text=หญ้าเนเปียร์" alt="หญ้าเนเปียร์">
+      <h3>หญ้าเนเปียร์ปากช่อง</h3>
+      <p>หญ้าเนเปียร์คุณภาพสูงสำหรับวัวชน ให้พลังงานสูง ปลูกง่าย โตไว</p>
+      <button onclick="orderNow('หญ้าเนเปียร์ปากช่อง')">สั่งซื้อ</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/800x300?text=หญ้ากินนี" alt="หญ้ากินนี">
+      <h3>หญ้ากินนี</h3>
+      <p>เหมาะสำหรับเลี้ยงวัวชน ให้โปรตีนสูง ดูแลง่าย</p>
+      <button onclick="orderNow('หญ้ากินนี')">สั่งซื้อ</button>
+    </div>
+
+  </section>
+
+  <section id="contact">
+    <h2>ติดต่อเรา</h2>
+    <p>โทร: 08x-xxx-xxxx</p>
+    <p>เฟซบุ๊ก: <a href="#" target="_blank">facebook.com/หญ้าวัวชนบ้านป่าพะยอม</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 หญ้าพันธุ์วัวชน บ้านป่าพะยอม พัทลุง
+  </footer>
+
+  <script>
+    function orderNow(productName) {
+      alert("คุณได้เลือกสั่งซื้อ: " + productName + " กรุณาติดต่อเราทางโทรศัพท์หรือเฟซบุ๊กเพื่อดำเนินการต่อ");
+    }
+  </script>
+
+</body>
+</html>
